@@ -16,6 +16,10 @@ Revision A is a design baseline. The firmware foundation is still under evaluati
 
 Read the [Revision A design specification](docs/design/Forge_MeshDeck_Design_Specification_RevA.md) for requirements, first-test scope, acceptance tests and open engineering decisions.
 
+## Operations manual
+
+The [illustrated Operations Manual Rev A](docs/operations/Forge_MeshDeck_Operations_Manual_RevA.md) documents the planned screens and navigation. Screen illustrations will be replaced or updated as hardware testing confirms the interface.
+
 ## Next milestone
 
 1. Review the source candidates and their licenses.
