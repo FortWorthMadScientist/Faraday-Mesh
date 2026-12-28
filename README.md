@@ -10,7 +10,7 @@ A T-Deck and T-Deck Plus handheld mesh terminal project. The working interface n
 
 ## Project status
 
-Revision A is a design baseline. The firmware foundation is still under evaluation. The earlier source patch has not passed a full firmware build or physical T-Deck validation. No production or flash-ready image is published here.
+Revision A is a design baseline. The [controller bench prototype](firmware/controller/README.md) passes host tests and builds for the T-Deck target. It is a serial-only simulation with no radio or display integration. Hardware validation and protocol integration remain outstanding.
 
 ## Design
 
@@ -23,7 +23,7 @@ The [illustrated Operations Manual Rev A](docs/operations/Forge_MeshDeck_Operati
 ## Next milestone
 
 1. Review the source candidates and their licenses.
-2. Establish a reproducible T-Deck build with pinned dependencies.
+2. Integrate real radio adapters and persistent profiles.
 3. Verify single-network switching and interoperability with known-good nodes.
 4. Add dashboard signal colors and input navigation, then expand in measured increments.
 
