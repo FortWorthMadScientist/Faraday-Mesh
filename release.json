@@ -1,0 +1,8 @@
+{
+  "version": "Rev 17",
+  "manifest": "firmware/rev17/manifest.json",
+  "fullImage": "firmware/rev17/forge-mesh-rev17-full.bin",
+  "fullSha256": "75508cee32b2f61cf0c1037ece366ba5a5f2897b2148e7a8f07fdd06964c88ad",
+  "application": "firmware/rev17/firmware.bin",
+  "applicationSha256": "b5df0dba568378bfd5cfba29ccedb73b364260b9715e90cdebc3dd1cb0efb37a"
+}
